@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Nex — Universal AI Documentation Platform — Watches a real website or code archive and turns what it observed into verified documentation, screenshots, video and SEO drafts." width="100%">
+  <img src=".github/assets/banner.jpg" alt="Nex — Universal AI Documentation Platform — Watches a real website or code archive and turns what it observed into verified documentation, screenshots, video and SEO drafts." width="100%">
 </p>
 
 <h1 align="center">Nex — Universal AI Documentation Platform</h1>
