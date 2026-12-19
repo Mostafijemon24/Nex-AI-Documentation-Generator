@@ -1,4 +1,32 @@
-# Nex — Universal AI Documentation Platform (PRS 3.0)
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Nex — Universal AI Documentation Platform — Watches a real website or code archive and turns what it observed into verified documentation, screenshots, video and SEO drafts." width="100%">
+</p>
+
+<h1 align="center">Nex — Universal AI Documentation Platform</h1>
+
+<p align="center">
+  <b>Watches a real website or code archive and turns what it observed into verified documentation, screenshots, video and SEO drafts.</b>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-blue" alt="GPL-3.0-only"></a>
+  <img src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs" alt="Next.js 16">
+  <img src="https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/workers-Redis%20%2B%20Celery-DC382D?logo=redis&logoColor=white" alt="Redis and Celery">
+  <img src="https://img.shields.io/badge/crawler-Playwright-2EAD33?logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/deploy-Docker%20Compose-2496ED?logo=docker&logoColor=white" alt="Docker Compose">
+</p>
+
+<p align="center">
+  <a href="#what-this-repository-is-for">What it's for</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="ARCHITECTURE.md">Architecture</a> ·
+  <a href="DEPLOYMENT.md">Deployment</a> ·
+  <a href="SECURITY.md">Security</a>
+</p>
+
+---
 
 **Nex** is a self-hosted platform that watches a real website or source archive, records what it observed, and turns those observations into documentation, screenshots, optional video, and SEO drafts.
 
@@ -7,7 +35,7 @@ It does **not** mark an AI provider, document, test, or deployment as successful
 | | |
 |---|---|
 | License | [GPL-3.0-only](LICENSE) |
-| Repository | [github.com/Mostafijemon24/Nex](https://github.com/Mostafijemon24/Nex) |
+| Repository | [github.com/Mostafijemon24/Nex-AI-Documentation-Generator](https://github.com/Mostafijemon24/Nex-AI-Documentation-Generator) |
 | Stack | Next.js 16 (web) · FastAPI (API) · PostgreSQL · Redis · Celery workers · Playwright · ffmpeg |
 
 ---
@@ -173,8 +201,8 @@ The layout adapts to small screens without sideways scrolling.
 You need Docker (and Compose). PostgreSQL, Redis, Playwright, and ffmpeg are inside the images.
 
 ```bash
-git clone https://github.com/Mostafijemon24/Nex.git
-cd Nex
+git clone https://github.com/Mostafijemon24/Nex-AI-Documentation-Generator.git
+cd Nex-AI-Documentation-Generator
 ./scripts/prepare-env.sh
 docker compose up --build
 ```
@@ -321,3 +349,20 @@ Copyright (C) 2026 Mostafijemon24
 This program is free software under the **GNU General Public License version 3 only** (`GPL-3.0-only`). See [`LICENSE`](LICENSE) and [`docs/LICENSING.md`](docs/LICENSING.md).
 
 Third-party packages keep their own licenses. WordPress, OpenRouter, Google, Oxion, and other remote APIs are used under **their** terms; your API keys and usage bills are not covered by this GPL.
+
+---
+
+<div align="center">
+
+### Author
+
+**Md Mostafijur Rahman (Mostafij Emon)**<br>
+Lead Website Designer &amp; full-stack developer · Dhaka, Bangladesh
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mostafijemon.com-0D152C?style=flat-square)](https://mostafijemon.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mostafijemon24-181717?style=flat-square&logo=github)](https://github.com/Mostafijemon24)
+[![Email](https://img.shields.io/badge/Email-hello%40mostafijemon.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@mostafijemon.com)
+
+If this project is useful to you, please give it a ⭐. It helps other people find it.
+
+</div>
